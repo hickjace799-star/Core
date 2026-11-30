@@ -1,0 +1,24 @@
+name: Core
+version: 1.0.0
+main: dev.boogiex.core.Core
+api-version: '1.21'
+description: Mythic weapons, power ranks, and gems. Java + Bedrock (Geyser/Floodgate) friendly.
+author: BoogieX
+softdepend: [floodgate, Geyser-Spigot]
+commands:
+  mythic:
+    description: Mythic admin tools
+    usage: /mythic <give|giveall|list|locate> ...
+  gem:
+    description: Your gem and energy
+    usage: /gem [set|energy] ...
+  power:
+    description: Your power and rank
+    usage: /power [player|set|add] ...
+  core:
+    description: Plugin utility
+    usage: /core <reload|controls>
+permissions:
+  core.admin:
+    description: Admin commands + admin mythic gear
+    default: op

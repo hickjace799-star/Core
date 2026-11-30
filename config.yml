@@ -1,0 +1,46 @@
+# ---------------- Mythics ----------------
+# Mythics only show up inside vanilla structure chests (dungeons, temples, mineshafts, ...)
+mythics:
+  loot:
+    enabled: true
+    chance: 0.05            # chance that any generated structure chest also holds a mythic
+    copies-per-mythic: 1    # max times each mythic can ever generate (0 = unlimited)
+
+# ---------------- Power / ranks (Strength-SMP style) ----------------
+power:
+  kill-gain: 1
+  death-loss: 1
+  loss-on-any-death: false   # false = only lose power when killed by a player
+  anti-farm-seconds: 300     # same killer+victim pair can't farm power inside this window
+
+ranks:
+  - name: Rookie
+    color: "&7"
+    power: 0
+    effects: []
+  - name: Fighter
+    color: "&a"
+    power: 5
+    effects: ["speed:0"]
+  - name: Warrior
+    color: "&e"
+    power: 15
+    effects: ["speed:0", "haste:0"]
+  - name: Champion
+    color: "&6"
+    power: 30
+    effects: ["speed:0", "haste:0", "resistance:0"]
+  - name: Legend
+    color: "&c"
+    power: 50
+    effects: ["speed:0", "haste:0", "resistance:0", "strength:0"]
+  - name: Mythic
+    color: "&5&l"
+    power: 100
+    effects: ["speed:1", "haste:1", "resistance:0", "strength:0", "health_boost:1"]
+
+# ---------------- Gems (Bliss-SMP style) ----------------
+gems:
+  auto-assign: true     # random gem on first join
+  start-energy: 3       # energy is 0-5; kills +1, deaths -1
+  cooldown-seconds: 30
